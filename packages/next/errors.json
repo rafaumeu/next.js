@@ -1364,5 +1364,7 @@
   "1363": "\\`experimental.turbopackRustReactCompiler\\` is only supported with Turbopack. Please remove the option or run Next.js with Turbopack in %s.",
   "1364": "\\`experimental.turbopackRustReactCompiler\\` requires \\`reactCompiler\\` to be enabled. Please add \\`reactCompiler: true\\` in %s.",
   "1365": "Expected a dev tiered cache handler for kind \"%s\".",
-  "1366": "Invariant: dev virtual filesystem item was not handled by the development bundler"
+  "1366": "Invariant: dev virtual filesystem item was not handled by the development bundler",
+  "1367": "Invariant: dev server state can only be updated in dev",
+  "1368": "Invariant: no app initialized"
 }
