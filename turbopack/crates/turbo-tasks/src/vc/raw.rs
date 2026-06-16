@@ -35,7 +35,9 @@ use crate::{
 /// bits 21..=0  (22 bits): cell index
 /// ```
 /// Because the `ValueTypeId` is always `>= 1`, the type is trivially non-zero
-#[derive(Clone, Copy, PartialEq, Eq, Hash, Serialize, Deserialize, Encode, Decode)]
+#[derive(
+    Clone, Copy, PartialEq, Eq, Hash, PartialOrd, Ord, Serialize, Deserialize, Encode, Decode,
+)]
 pub struct CellId(NonZeroU32);
 
 /// Number of low bits used for the cell index.

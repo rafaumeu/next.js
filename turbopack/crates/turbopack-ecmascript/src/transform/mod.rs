@@ -27,7 +27,7 @@ use turbo_tasks::{ResolvedVc, Vc};
 use turbo_tasks_fs::FileSystemPath;
 use turbopack_core::{
     environment::Environment,
-    issue::{Issue, IssueExt, IssueSeverity, IssueSource, IssueStage, StyledString},
+    issue::{Issue, IssueSeverity, IssueSource, IssueStage, StyledString},
     source::Source,
 };
 
